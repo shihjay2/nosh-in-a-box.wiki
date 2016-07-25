@@ -37,6 +37,33 @@ Then type this:
 Grab something to nosh on since it will take a bit do build the virtual machine.  You'll return back to your command prompt when it is done.  Now enter the virtual machine by the SSH (Secure Shell) command:
 <code>vagrant ssh</code>
 
+### Step 8: First-time installation routine in your brand-new NOSH-in-a-Box.
+When you first enter your SSH, you'll be asked a series of questions.
+
+1. Enter your username
+This is self explinatory.  Use this username when you are trying to login via SSH externally or to access phpMyAdmin.
+
+2. Enter your MySQL password.  Use this username when you are trying to login via SSH externally or to access phpMyAdmin.
+
+3. Enter your domain name.  Use the domain name (yourdomain.com) that you have registered on NameCheap.  Leave this blank to register your SSL certificate at a later time.
+
+4. Enter new UNIX password.  Use this password when you are trying to login via SSH externally.  Can be the same as your MySQL password.
+
+5. Full Name[].  Enter your full name.  Leave the others afterwards blank.
+
+6. Is the information correct?  Type Y.
+
+Grab something else to nosh on since it will take a bit do build install all dependencies and NOSH ChartingSystem itself.
+
+It's then going to ask you for an email address to register to [Let's Encrypt](https://letsencrypt.org/) so that you can have a free SSL certificate (so you can access https://yourdomain.com/nosh)!
+
+### Step 9: Go to your NOSH ChartingSystem website to complete the last part of the installation
+Go to  https://yourdomain.com/nosh
+
+If you're inside your local-area-network (LAN), you may have errors getting into NOSH ChartingSystem by using the domain name because your router is configured not to allow external addresses to reach internal address.  To circumvent this, go back to the terminal where the last installation routine took place (you'll see a command prompt) and type in the URL with a numerical IP address in the end of the installation script such as.
+
+https://192.168.0.1/nosh
+
 ### Manual method
 
 **Step 1:** Make sure you have all the [prequisites installed and running on your system](https://github.com/shihjay2/nosh-cs/wiki/Prerequisites).
