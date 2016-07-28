@@ -1,5 +1,10 @@
 NOSH ChartingSystem is now best installed as NOSH-in-a-Box. NOSH-in-a-Box is essentially a virtual machine installation.  In other words, another computer operating system, which is called the guest operating system, is working inside your original computer operating system, which is called the host operating system.  This guest operating system (NOSH-in-a-Box) is a pre-packaged version of the latest Long-Term-Support release of Ubuntu that has only the necessary dependencies that NOSH ChartingSystem needs so that it will work right out-of-the-box without any likelihood of mess ups or failures during the installation.  Furthermore, the host operating system can be either Windows, Mac, or any Linux distribution since it relies on [VirtualBox](https://www.virtualbox.org) and [Vagrant](https://www.vagrantup.com/) to do the virtual machine generation and loading.
 
+### Preparation
+1. Make sure you have a valid [Google Gmail](https://gmail.com) account so that you can send emails and SMS text messages from NOSH ChartingSystem.
+2. Make sure you have a domain name registered and linked to the IP address where NOSH-in-a-Box is connected to.  You can get a crazy cheap one ($0.88/year) at [Namecheap](https://www.namecheap.com).  They have great instructions for how to do this.
+3. If your NOSH-in-a-Box is installed physically and is behind a network router, make sure port forwarding is set for ports 22 (for SSH), 80 (for HTTP), and 443 (for HTTPS) going to the local area IP address for NOSH-in-a-Box.
+
 ### Step 1: Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 
 Builds are available for Windows, Mac, and Linux
 
@@ -26,14 +31,14 @@ Open up a terminal and go to the directory you created.
 
 * On Windows, use cmder as installed above.  
 
-* On OS X, open your Applications folder, then open the Utilities folder. Open the Terminal application.
+* On Mac, open your Applications folder, then open the Utilities folder. Open the Terminal application.
 
 * On Linux, you probably already know how to get there :)
 
 Then type this:
-<code>cd C:\Users\Me\nosh</code> for Windows, 
-<code>cd /Users/Me/nosh</code> for Mac, 
-<code>cd /home/Me/nosh</code> for Linux
+* <code>cd C:\Users\Me\nosh</code> for Windows
+* <code>cd /Users/Me/nosh</code> for Mac
+* <code>cd /home/Me/nosh</code> for Linux
 
 Then type this:
 <code>vagrant plugin install vagrant-vbguest</code>
@@ -48,7 +53,7 @@ Grab something to nosh on since it will take a bit do build the virtual machine.
 When you first enter your SSH, you'll be asked a series of questions.
 
 1. Enter your username
-This is self explinatory.  Use this username when you are trying to login via SSH externally or to access phpMyAdmin.
+This is self explanatory.  Use this username when you are trying to login via SSH externally or to access phpMyAdmin.
 
 2. Enter your MySQL password.  Use this username when you are trying to login via SSH externally or to access phpMyAdmin.
 
@@ -70,41 +75,5 @@ Go to  https://yourdomain.com/nosh
 If you're inside your local-area-network (LAN), you may have errors getting into NOSH ChartingSystem by using the domain name because your router is configured not to allow external addresses to reach internal address.  To circumvent this, go back to the terminal where the last installation routine took place (you'll see a command prompt) and type in the URL with a numerical IP address in the end of the installation script such as.
 
 https://192.168.0.152/nosh
-
-### Manual method
-
-**Step 1:** Make sure you have all the [prequisites installed and running on your system](https://github.com/shihjay2/nosh-cs/wiki/Prerequisites).
-
-**Step 2:** [Download the latest file from GitHub](https://github.com/shihjay2/nosh-cs/archive/master.zip).
-
-**Step 3:** Unzip the file to a directory of your choice.
-
-**Step 4:** Go to the “nosh-cs” directory that was just created and type,
-<code>sh install.sh</code>
-
-Now, go to [post-installation procedures](https://github.com/shihjay2/nosh-cs/wiki/Post-Installation-Procedures). 
-
-### What happens if the installation process gets messed up and I can't get into https://localhost/nosh?  
-
-**Caution:** This is only for the situation where you are installing NOSH for the first time and you have not entered any patient data yet.  Doing these following commands will permanently erase all of your database and patient files!!!
-
-**Preparation step for Ubuntu users:** If you are installing from the [Ubuntu PPA Method](https://github.com/shihjay2/nosh-cs/wiki/Installation#ubuntu-ppa), type:
-
-<code>sudo apt-get remove nosh-cs</code>
-
-**Step 1:** For both installation methods, going forward, type the following commands to delete the documents directory and it's subdirectories:  If your documents directory that you entered is different than <code>/noshdocuments</code>, then enter the appropriate directory name.
-
-<code>sudo rm -rf /noshdocuments<code>
-
-**Step 2:** Then delete the NOSH database (MYSQLROOTUSER is typcally <code>root</code>; make sure there is not space between <code>-p</code> and the MYSQLPASSWORD.
-
-<code>mysql -u MYSQLROOTUSER -pMYSQLPASSWORD</code>
-
-**Step 3:** In the mysql prompt, type:
-<code>DROP DATABASE nosh;</code>
-
-<code>exit</code>
-
-**Step 5:** Install NOSH again with one of the above methods.
 
 
