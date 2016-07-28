@@ -17,7 +17,7 @@ Also download, unzip, and run this [agent.cmd file](https://gist.github.com/Shoo
 ### Step 4: Create a folder where you're going to install NOSH-in-a-Box.
 It doesn't matter what you call it (C:\Users\Me\nosh, /Users/Me/nosh, or /home/Me/nosh).  This folder is also where your NOSH database backups will be placed.  Just remember what it is because you need it for the next step.
 
-### Step 5: Download the latest [.ZIP release of NOSH-in-the-Box](https://github.com/shihjay2/nosh-in-a-box/releases)
+### Step 5: Download the latest [.ZIP release of NOSH-in-a-Box](https://github.com/shihjay2/nosh-in-a-box/releases)
 
 ### Step 6: Unzip or extract the entire contents of the ZIP into the folder you created in step 3.
 
