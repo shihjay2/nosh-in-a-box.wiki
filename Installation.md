@@ -52,18 +52,29 @@ Grab something to nosh on since it will take a bit do build the virtual machine.
 ### Step 9: First-time installation routine in your brand-new NOSH-in-a-Box.
 When you first enter your SSH, you'll be asked a series of questions.
 
-1. Enter your username
+**Enter your username**
+
 This is self explanatory.  Use this username when you are trying to login via SSH externally or to access phpMyAdmin.
 
-2. Enter your MySQL password.  Use this username when you are trying to login via SSH externally or to access phpMyAdmin.
+**Enter your MySQL password**
 
-3. Enter your domain name.  Use the domain name (yourdomain.com) that you have registered on NameCheap.  Leave this blank to register your SSL certificate at a later time.
+Use this username when you are trying to login via SSH externally or to access phpMyAdmin.
 
-4. Enter new UNIX password.  Use this password when you are trying to login via SSH externally.  Can be the same as your MySQL password.
+**Enter your domain name**  
 
-5. Full Name[].  Enter your full name.  Leave the others afterwards blank.
+Use the domain name (yourdomain.com) that you have registered on NameCheap.  Leave this blank to register your SSL certificate at a later time.
 
-6. Is the information correct?  Type Y.
+**Enter new UNIX password**
+
+Use this password when you are trying to login via SSH externally.  Can be the same as your MySQL password.
+
+**Full Name**
+
+Enter your full name.  Leave the others afterwards blank.
+
+**Is the information correct?**
+
+Type Y.
 
 Grab something else to nosh on since it will take a bit do build install all dependencies and NOSH ChartingSystem itself.
 
