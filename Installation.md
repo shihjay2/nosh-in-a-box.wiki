@@ -29,7 +29,7 @@ Open up a terminal and go to the directory you created.
 * On Linux, you probably already know how to get there :)
 
 Then type this:
-<code>cd <directory I created in Step 2></code>
+<code>cd directory_I_created_in_step_2</code>
 
 Then type this:
 <code>vagrant plugin install vagrant-vbguest</code>
