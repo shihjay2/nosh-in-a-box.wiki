@@ -29,8 +29,8 @@ Open up a terminal and go to the directory you created.
 * On Linux, you probably already know how to get there :)
 
 Then type this:
-<code>cd C:\Users\Me\nosh</code> for Windows
-<code>cd /Users/Me/nosh</code> for Mac
+<code>cd C:\Users\Me\nosh</code> for Windows, 
+<code>cd /Users/Me/nosh</code> for Mac, 
 <code>cd /home/Me/nosh</code> for Linux
 
 Then type this:
