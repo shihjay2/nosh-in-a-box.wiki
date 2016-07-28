@@ -1,32 +1,32 @@
 NOSH ChartingSystem is now best installed as NOSH-in-a-Box. NOSH-in-a-Box is essentially a virtual machine installation.  In other words, another computer operating system, which is called the guest operating system, is working inside your original computer operating system, which is called the host operating system.  This guest operating system (NOSH-in-a-Box) is a pre-packaged version of the latest Long-Term-Support release of Ubuntu that has only the necessary dependencies that NOSH ChartingSystem needs so that it will work right out-of-the-box without any likelihood of mess ups or failures during the installation.  Furthermore, the host operating system can be either Windows, Mac, or any Linux distribution since it relies on [VirtualBox](https://www.virtualbox.org) and [Vagrant](https://www.vagrantup.com/) to do the virtual machine generation and loading.
 
-### Preparation
+### Step 1: Preparation
 1. Make sure you have a valid [Google Gmail](https://gmail.com) account so that you can send emails and SMS text messages from NOSH ChartingSystem.
 2. Make sure you have a domain name registered and linked to the IP address where NOSH-in-a-Box is connected to.  You can get a crazy cheap one ($0.88/year) at [Namecheap](https://www.namecheap.com).  They have great instructions for how to do this.
 3. If your NOSH-in-a-Box is installed physically and is behind a network router, make sure port forwarding is set for ports 22 (for SSH), 80 (for HTTP), and 443 (for HTTPS) going to the local area IP address for NOSH-in-a-Box.
 
-### Step 1: Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 
+### Step 2: Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 
 Builds are available for Windows, Mac, and Linux
 
 Make sure you download and install the VM VirtualBox Extension Pack as well.
 
-### Step 2: Download and install [Vagrant](https://www.vagrantup.com/downloads.html)
+### Step 3: Download and install [Vagrant](https://www.vagrantup.com/downloads.html)
 Builds are available for Windows, Mac, and Linux.
 
-### Step 3: Download and install [Git](https://git-scm.com/downloads)
+### Step 4: Download and install [Git](https://git-scm.com/downloads)
 Builds are available for Windows, Mac, and Linux.
 
 ### Extra Step for Windows: Download and install [cmder](http://cmder.net/)
 Also download, unzip, and run this [agent.cmd file](https://gist.github.com/Shoozza/8fe8b0c85fa89cd3b1c4/archive/2e6a3b46ad9872a01604819c35e57edbbe9f912b.zip) to turn on ssh-agent.
 
-### Step 4: Create a folder where you're going to install NOSH-in-a-Box.
+### Step 5: Create a folder where you're going to install NOSH-in-a-Box.
 It doesn't matter what you call it (C:\Users\Me\nosh, /Users/Me/nosh, or /home/Me/nosh).  This folder is also where your NOSH database backups will be placed.  Just remember what it is because you need it for the next step.
 
-### Step 5: Download the latest [.ZIP release of NOSH-in-a-Box](https://github.com/shihjay2/nosh-in-a-box/releases)
+### Step 6: Download the latest [.ZIP release of NOSH-in-a-Box](https://github.com/shihjay2/nosh-in-a-box/releases)
 
-### Step 6: Unzip or extract the entire contents of the ZIP into the folder you created in step 3.
+### Step 7: Unzip or extract the entire contents of the ZIP into the folder you created in step 3.
 
-### Step 7: Vagrant Up!
+### Step 8: Vagrant Up!
 Open up a terminal and go to the directory you created.
 
 * On Windows, use cmder as installed above.  
@@ -49,7 +49,7 @@ Then type this:
 Grab something to nosh on since it will take a bit do build the virtual machine.  You'll return back to your command prompt when it is done.  Now enter the virtual machine by the SSH (Secure Shell) command:
 <code>vagrant ssh</code>
 
-### Step 8: First-time installation routine in your brand-new NOSH-in-a-Box.
+### Step 9: First-time installation routine in your brand-new NOSH-in-a-Box.
 When you first enter your SSH, you'll be asked a series of questions.
 
 1. Enter your username
@@ -69,7 +69,7 @@ Grab something else to nosh on since it will take a bit do build install all dep
 
 It's then going to ask you for an email address to register to [Let's Encrypt](https://letsencrypt.org/) so that you can have a free SSL certificate (so you can access https://yourdomain.com/nosh)!
 
-### Step 9: Go to your NOSH ChartingSystem website to complete the last part of the installation
+### Step 10: Go to your NOSH ChartingSystem website to complete the last part of the installation
 Go to  https://yourdomain.com/nosh
 
 If you're inside your local-area-network (LAN), you may have errors getting into NOSH ChartingSystem by using the domain name because your router is configured not to allow external addresses to reach internal address.  To circumvent this, go back to the terminal where the last installation routine took place (you'll see a command prompt) and type in the URL with a numerical IP address in the end of the installation script such as.
