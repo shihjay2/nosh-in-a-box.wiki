@@ -22,7 +22,7 @@ It doesn't matter what you call it (C:\Users\Me\nosh, /Users/Me/nosh, or /home/M
 ### Step 7: Vagrant Up!
 Open up a terminal and go to the directory you created.
 
-* On Windows, use this [resource](http://pcsupport.about.com/od/commandlinereference/f/open-command-prompt.htm) depending on which version you use.  
+* On Windows, use cmder as installed above.  
 
 * On OS X, open your Applications folder, then open the Utilities folder. Open the Terminal application.
 
@@ -65,7 +65,7 @@ Go to  https://yourdomain.com/nosh
 
 If you're inside your local-area-network (LAN), you may have errors getting into NOSH ChartingSystem by using the domain name because your router is configured not to allow external addresses to reach internal address.  To circumvent this, go back to the terminal where the last installation routine took place (you'll see a command prompt) and type in the URL with a numerical IP address in the end of the installation script such as.
 
-https://192.168.0.1/nosh
+https://192.168.0.152/nosh
 
 ### Manual method
 
