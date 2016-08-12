@@ -8,7 +8,7 @@ NOSH ChartingSystem is now best installed as NOSH-in-a-Box. Even better, all of 
 ### Step 2: Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 
 Builds are available for Windows, Mac, and Linux
 
-Make sure you download and install the VM VirtualBox Extension Pack as well.
+Make sure you download and install the VM VirtualBox Extension Pack as well.  Once installed, open up VirtualBox, click on File and then Preferences.  Click on Extensions.  Click on the icon on the right hand side that looks like an orange arrow pointing downwards and select the recently downloaded extension pack to install it.
 
 ### Step 3: Download and install [Vagrant](https://www.vagrantup.com/downloads.html)
 Builds are available for Windows, Mac, and Linux.
