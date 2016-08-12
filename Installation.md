@@ -20,7 +20,7 @@ Builds are available for Windows, Mac, and Linux.
 Also download, unzip, and run this [agent.cmd file](https://gist.github.com/Shoozza/8fe8b0c85fa89cd3b1c4/archive/2e6a3b46ad9872a01604819c35e57edbbe9f912b.zip) to turn on ssh-agent.
 
 ### Step 5: Create a folder where you're going to install NOSH-in-a-Box.
-It doesn't matter what you call it (C:\Users\Me\nosh, /Users/Me/nosh, or /home/Me/nosh).  This folder is also where your NOSH database backups will be placed.  Just remember what it is because you need it for the next step.
+It doesn't matter what you call it (C:\Users\Me\nosh, /Users/Me/nosh, or /home/Me/nosh).  This folder is also where your NOSH database backups will be placed.  Just remember what it is because you need it for the next step.  For Windows only, make sure there are no spaces in the directory (like C:\Users\Me Too\nosh) as the plugin installation in step 8 will fail.
 
 ### Step 6: Download the latest [.ZIP release of NOSH-in-a-Box](https://github.com/shihjay2/nosh-in-a-box/releases)
 
