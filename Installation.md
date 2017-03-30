@@ -25,6 +25,53 @@ It doesn't matter what you call it (C:\Users\Me\nosh, /Users/Me/nosh, or /home/M
 ### Step 6: Download the latest [.ZIP release of NOSH-in-a-Box](https://github.com/shihjay2/nosh-in-a-box/releases)
 
 ### Step 7: Unzip or extract the entire contents of the ZIP into the folder you created in step 3.
+#### _Important_
+If you are running NOSH inside a local area network and if you have a domain name assigned to your network, you need to make one change to <code>Vagrantfile</code> to allow users outside of your network to access NOSH.  First you need to find the IP address of your router.  These are the steps to find it.
+
+#### Windows:
+
+Click Start > All Programs > Accessories > Command Prompt.
+
+When Command Prompt is open, type the following command: <code>ipconfig | findstr /i "Gateway"</code> (You can copy & paste it in the command prompt; just right-click anywhere in the command prompt window and select Paste.)
+
+You should see something like this:
+```
+    C:\Documents and Settings\administrator>ipconfig | findstr /i "Gateway"
+    Default Gateway . . . . . . . . . : 192.168.1.1
+```
+
+In this example, your default gateway (router) IP address is 192.168.1.1.
+
+#### Linux:
+
+You'll need to open a Terminal. Depending on your Linux distribution, it can be located in the menu items at the top, or at the bottom of your screen. In this example, we will use Ubuntu__. Click Applications > System Tools > Terminal.
+
+When terminal is open, type the following command: <code>ip route | grep default</code>
+
+The output of this should look something like the following:
+```
+    joe$ ip route | grep default
+    default via 192.168.1.1 dev eth0 proto static
+```
+
+In this example, again, 192.168.1.1 is your default gateway (router) IP address.
+
+
+#### Mac OS X:
+
+Open the Terminal application. To do this, click Finder > Applications > Utilities > Terminal.app.
+
+When Terminal.app is open, type the following command: <code>netstat -nr | grep default</code>
+
+This will output the following:
+```
+    joe$ netstat -nr | grep default
+    default 192.168.1.1 UGSc 50 46 en1
+```
+
+In this example, again, 192.168.1.1 is your default gateway (router) IP address.
+
+Once you have the router IP address, replace the item <code><ip address></code> near the bottom of the <code>Vagrantfile</code> with the IP address that you have identified above.  Then remove the # characters in  3 lines before the <code>end</code> line.  This line starts with <code>config.vm.provision "shell",</code>
 
 ### Step 8: Vagrant Up!
 Open up a terminal and go to the directory you created.
@@ -85,6 +132,7 @@ Go to  https://yourdomain.com/nosh
 
 If you're inside your local-area-network (LAN), you may have errors getting into NOSH ChartingSystem by using the domain name because your router is configured not to allow external addresses to reach internal address.  To circumvent this, go back to the terminal where the last installation routine took place (you'll see a command prompt) and type in the URL with a numerical IP address in the end of the installation script such as.
 
-https://192.168.0.152/nosh
+https://192.168.1.152/nosh
+
 
 
