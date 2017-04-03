@@ -23,8 +23,11 @@ Click on "Add credentials" and select "OAuth 2.0 client ID":
 Click on "Configure consent screen":
 ![](http://noshchartingsystem.com/Google6.png)
 
-Fill in the fields as shown below (Email address will be pre-populated to your Gmail account) and press "Save":
-![](http://noshchartingsystem.com/Google7e.png)
+Fill in the fields (Email address will be pre-populated to your Gmail account) such as
+* Product Name: `NOSH ChartingSystem`
+* Product Logo: `https://cloud.noshchartingsystem.com/SAAS-Logo-120.jpg`
+* and press "Save":
+* ![](http://noshchartingsystem.com/Google7e.png)
 
 Fill in the fields as shown below.  Select "Web Application" and name the profile as "NOSH" or anything you like.  Under "Authorized redirect URIs", enter your domain name (ie mynosh.org) where `<Your Domain Name>.com` is in the image below.  Keep the rest of the URL the same.  For instance: `https://mynosh.org/nosh/googleoauth`.  Click "Create":
 ![](http://noshchartingsystem.com/Google8.png)
