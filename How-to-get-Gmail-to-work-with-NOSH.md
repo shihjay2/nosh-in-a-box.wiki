@@ -3,37 +3,30 @@ In order for your NOSH ChartingSystem installation to send appointment reminder 
 
 # Access the Google Developers Console
 The Google Developers Console is available from [https://console.developers.google.com](https://console.developers.google.com).  You need to log in as your Gmail account here.
-![](http://noshchartingsystem.com/Google1.png)
+![](http://cloud.noshchartingsystem.com/google1.png)
 
 # Create a Project
-Click on "Create a project...":
-
-![](http://noshchartingsystem.com/Google2e.png)
+Click on "Select a project" and "+" button:
+![](https://cloud.noshchartingsystem.com/google2.png)
 
 Name it anything you like (example is NOSH).  Select "Yes" and click on "I agree...", then "Create":
-![](http://noshchartingsystem.com/Google3.png)
+![](http://cloud.noshchartingsystem.com/google3.png)
 
 # Set Credentials
-After your NOSH project is created, you'll be presented with the screen below.  On the left hand menu, click on "APIs & auth" and then "Credentials":
-![](http://noshchartingsystem.com/Google4.png)
+After your NOSH project is created, you'll be presented with the screen below.  On the left hand menu, click on "Credentials", then "Create credentials" and select "OAuth 2.0 client ID":
+![](http://cloud.noshchartingsystem.com/google4.png)
 
-Click on "Add credentials" and select "OAuth 2.0 client ID":
-![](http://noshchartingsystem.com/Google5e.png)
+Click on "Web application" and Fill in the fields as shown below.  Select "Web Application" and name the profile as "NOSH" or anything you like.  Under "Authorized redirect URIs", enter your domain name (ie mynosh.org) where `<Your Domain Name>.com` is in the image below.  Keep the rest of the URL the same.  For instance: `https://mynosh.org/nosh/googleoauth`.  Click "Create":
+![](https://cloud.noshchartingsystem.com/google6.png)
 
-Click on "Configure consent screen":
-![](http://noshchartingsystem.com/Google6.png)
-
-Fill in the fields (Email address will be pre-populated to your Gmail account) such as
+Click on "OAuth consent screen" and fill in the fields (Email address will be pre-populated to your Gmail account) such as
 * Product Name: `NOSH ChartingSystem`
 * Product Logo: `https://cloud.noshchartingsystem.com/SAAS-Logo-120.jpg`
 * and press "Save":
-* ![](http://noshchartingsystem.com/Google7e.png)
-
-Fill in the fields as shown below.  Select "Web Application" and name the profile as "NOSH" or anything you like.  Under "Authorized redirect URIs", enter your domain name (ie mynosh.org) where `<Your Domain Name>.com` is in the image below.  Keep the rest of the URL the same.  For instance: `https://mynosh.org/nosh/googleoauth`.  Click "Create":
-![](http://noshchartingsystem.com/Google8.png)
+![](https://cloud.noshchartingsystem.com/google5.png)
 
 You'll be presented with a screen that shows the Client ID and Client Secret.  Close the dialog box and you'll be presented with a list of profiles.  Click on the Download icon on the right hand side.  You will then save this .json file on your computer.  Remember where you saved it because you'll need to upload it next!
-![](http://noshchartingsystem.com/Google9e.png)
+![](https://cloud.noshchartingsystem.com/google7.png)
 
 # Enable the Gmail API
 In the Google Developer Console, click on Dashboard on the left hand side and then click on Enable API and then Gmail API.
