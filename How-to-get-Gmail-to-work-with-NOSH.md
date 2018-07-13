@@ -31,10 +31,8 @@ You'll be presented with a screen that shows the Client ID and Client Secret.  C
 # Enable the Gmail API
 In the Google Developer Console, click on Dashboard on the left hand side and then click on Enable API and then Gmail API.
  
-# Upload to NOSH
-If this is your first installation of NOSH, go to you NOSH installation (ie `https://mynosh.org/nosh`) and it will automatically take you to the NOSH ChartingSystem GMail Integration Setup Page. Click on the "upload it here" link and select the .json file you just saved and you're done.  You'll be taken to the remainder of the installation file.  Make sure that when you enter the Gmail username in the installation page that it matches the the Gmail account that you have created the client ID and secret.
-
-If you are updating your Google client ID an secret, go to `https://mynosh.org/nosh/google_start` to update your file.
+# Setup NOSH
+If this is your first installation of NOSH, you'll be presented with the Installation page and proceed after entering your values.  You'll then be logged in as the Admin user to proceed with the remainder of your practice setup.  You'll be first presented to the Setup Mail page and here, you select Google Gmail option and then fill in the Google Client ID and Google Client Secret values as indicated before.  Save the setup and you'll be next seeing a Google screen requesting authorization and offline access, which you will approve.  Afterwards the system will send a test e-mail to your practice email account to ensure that your setup is correct.
 
 # Offline access
 Login as the Administrator user and you will be prompted to login to Google to allow offline access (this will allow NOSH to send emails such as appointment reminders in the background).  You only need to do this once and you're set!
